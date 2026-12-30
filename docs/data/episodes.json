@@ -1,0 +1,302 @@
+[
+  {
+    "episode": "S01-1",
+    "family": 1,
+    "name": "Delivered",
+    "ids": [
+      "P021",
+      "P030",
+      "P017"
+    ]
+  },
+  {
+    "episode": "S01-2",
+    "family": 1,
+    "name": "Delivered",
+    "ids": [
+      "P050",
+      "P019",
+      "P058"
+    ]
+  },
+  {
+    "episode": "S01-3",
+    "family": 1,
+    "name": "Delivered",
+    "ids": [
+      "P079",
+      "P006",
+      "P025"
+    ]
+  },
+  {
+    "episode": "S02-1",
+    "family": 2,
+    "name": "API timeout",
+    "ids": [
+      "P008",
+      "P032",
+      "P083"
+    ]
+  },
+  {
+    "episode": "S02-2",
+    "family": 2,
+    "name": "API timeout",
+    "ids": [
+      "P072",
+      "P061",
+      "P039"
+    ]
+  },
+  {
+    "episode": "S02-3",
+    "family": 2,
+    "name": "API timeout",
+    "ids": [
+      "P063",
+      "P060",
+      "P007"
+    ]
+  },
+  {
+    "episode": "S03-1",
+    "family": 3,
+    "name": "Second charge",
+    "ids": [
+      "P081",
+      "P034",
+      "P078"
+    ]
+  },
+  {
+    "episode": "S03-2",
+    "family": 3,
+    "name": "Second charge",
+    "ids": [
+      "P011",
+      "P018",
+      "P064"
+    ]
+  },
+  {
+    "episode": "S03-3",
+    "family": 3,
+    "name": "Second charge",
+    "ids": [
+      "P036",
+      "P023",
+      "P043"
+    ]
+  },
+  {
+    "episode": "S04-1",
+    "family": 4,
+    "name": "Failed transfer",
+    "ids": [
+      "P070",
+      "P059",
+      "P038"
+    ]
+  },
+  {
+    "episode": "S04-2",
+    "family": 4,
+    "name": "Failed transfer",
+    "ids": [
+      "P082",
+      "P051",
+      "P067"
+    ]
+  },
+  {
+    "episode": "S04-3",
+    "family": 4,
+    "name": "Failed transfer",
+    "ids": [
+      "P040",
+      "P048",
+      "P029"
+    ]
+  },
+  {
+    "episode": "S05-1",
+    "family": 5,
+    "name": "One unit short",
+    "ids": [
+      "P089",
+      "P069",
+      "P035"
+    ]
+  },
+  {
+    "episode": "S05-2",
+    "family": 5,
+    "name": "One unit short",
+    "ids": [
+      "P062",
+      "P056",
+      "P041"
+    ]
+  },
+  {
+    "episode": "S05-3",
+    "family": 5,
+    "name": "One unit short",
+    "ids": [
+      "P087",
+      "P066",
+      "P020"
+    ]
+  },
+  {
+    "episode": "S06-1",
+    "family": 6,
+    "name": "Wrong payee",
+    "ids": [
+      "P001",
+      "P027",
+      "P012"
+    ]
+  },
+  {
+    "episode": "S06-2",
+    "family": 6,
+    "name": "Wrong payee",
+    "ids": [
+      "P022",
+      "P086",
+      "P024"
+    ]
+  },
+  {
+    "episode": "S06-3",
+    "family": 6,
+    "name": "Wrong payee",
+    "ids": [
+      "P080",
+      "P053",
+      "P085"
+    ]
+  },
+  {
+    "episode": "S07-1",
+    "family": 7,
+    "name": "Wrong mint",
+    "ids": [
+      "P013",
+      "P047",
+      "P074"
+    ]
+  },
+  {
+    "episode": "S07-2",
+    "family": 7,
+    "name": "Wrong mint",
+    "ids": [
+      "P084",
+      "P014",
+      "P031"
+    ]
+  },
+  {
+    "episode": "S07-3",
+    "family": 7,
+    "name": "Wrong mint",
+    "ids": [
+      "P076",
+      "P068",
+      "P002"
+    ]
+  },
+  {
+    "episode": "S08-1",
+    "family": 8,
+    "name": "RPC silence",
+    "ids": [
+      "P026",
+      "P052",
+      "P037"
+    ]
+  },
+  {
+    "episode": "S08-2",
+    "family": 8,
+    "name": "RPC silence",
+    "ids": [
+      "P057",
+      "P004",
+      "P075"
+    ]
+  },
+  {
+    "episode": "S08-3",
+    "family": 8,
+    "name": "RPC silence",
+    "ids": [
+      "P028",
+      "P088",
+      "P077"
+    ]
+  },
+  {
+    "episode": "S09-1",
+    "family": 9,
+    "name": "Early delivery",
+    "ids": [
+      "P049",
+      "P044",
+      "P042"
+    ]
+  },
+  {
+    "episode": "S09-2",
+    "family": 9,
+    "name": "Early delivery",
+    "ids": [
+      "P071",
+      "P090",
+      "P065"
+    ]
+  },
+  {
+    "episode": "S09-3",
+    "family": 9,
+    "name": "Early delivery",
+    "ids": [
+      "P073",
+      "P015",
+      "P010"
+    ]
+  },
+  {
+    "episode": "S10-1",
+    "family": 10,
+    "name": "Late delivery",
+    "ids": [
+      "P016",
+      "P054",
+      "P045"
+    ]
+  },
+  {
+    "episode": "S10-2",
+    "family": 10,
+    "name": "Late delivery",
+    "ids": [
+      "P046",
+      "P005",
+      "P009"
+    ]
+  },
+  {
+    "episode": "S10-3",
+    "family": 10,
+    "name": "Late delivery",
+    "ids": [
+      "P033",
+      "P055",
+      "P003"
+    ]
+  }
+]

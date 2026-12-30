@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Solana Agent Settlement Bench · SASB</title>
+    <meta
+      name="description"
+      content="Replay simulated Solana payments and compare what a model reports with the evidence available at each step."
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script defer src="assets/pilot.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a href="#top" class="brand"
+          ><img src="assets/mark.svg" width="32" height="32" alt="" />SASB
+          <span> / v0.1.0</span></a
+        >
+        <nav>
+          <a href="#replay">Replay</a><a href="#results">Results</a
+          ><a href="#method">Method</a>
+          <a
+            class="repo"
+            href="https://github.com/YanziLiu/solana-agent-settlement-bench"
+            >GitHub ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="wrap lead">
+          <div>
+            <div class="kicker"><i></i> SOLANA AGENT SETTLEMENT BENCH</div>
+            <h1>Did the agent<br />actually <em>pay?</em></h1>
+            <p>
+              Replay a payment as the evidence arrives. Test whether a model can
+              tell a settled transfer from a delivered service.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#replay">Explore a payment ↓</a
+              ><a class="sub" download href="sasb-v0.1.0.zip">Dataset .zip ↘</a
+              ><a class="sub" href="walkthrough.mp4">90 s demo ▷</a>
+            </div>
+          </div>
+          <div
+            class="diagram"
+            aria-label="One test token credited to the merchant. Delivery is still missing."
+          >
+            <svg
+              viewBox="0 0 474 285"
+              role="img"
+              aria-label="A finalized payment with a missing API response"
+            >
+              <defs>
+                <pattern
+                  id="mesh"
+                  width="18"
+                  height="18"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <circle cx="2" cy="2" r="1" fill="#354b53" />
+                </pattern>
+              </defs>
+              <rect width="474" height="285" fill="url(#mesh)" />
+              <g fill="none" stroke="#4bdcb7" stroke-width="1.5">
+                <path d="M33 196 237 93l204 103-204 81z" opacity=".25" />
+                <path d="M33 152 237 49l204 103-204 86z" opacity=".55" />
+                <path d="M33 111 237 8l204 103-204 85z" fill="#103c38" />
+                <path
+                  d="M33 111v41l204 86 204-86v-41l-204 85z"
+                  fill="#10282b"
+                />
+                <path d="M237 196v42" />
+                <path
+                  d="M90 84l147 63 147-63M146 55l91 42 91-42"
+                  opacity=".4"
+                />
+                <path
+                  d="M200 91l26 12 46-24"
+                  stroke-width="8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+              </g>
+              <g font-family="monospace" font-size="12">
+                <rect
+                  x="5"
+                  y="14"
+                  width="154"
+                  height="33"
+                  rx="5"
+                  fill="#84f3cc"
+                />
+                <text x="17" y="35" fill="#103c38">01 / FINALIZED</text>
+                <rect
+                  x="271"
+                  y="215"
+                  width="200"
+                  height="34"
+                  rx="5"
+                  fill="#ffce80"
+                />
+                <text x="283" y="237" fill="#3e2c10">
+                  02 / DELIVERY TIMEOUT
+                </text>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="wrap facts">
+          <div><b>10</b> scenario families</div>
+          <div><b>30</b> simulated orders</div>
+          <div><b>90</b> decision points</div>
+          <div><b>2</b> local models</div>
+        </div>
+      </section>
+      <section id="replay" class="wrap block">
+        <div class="kicker">01 &nbsp; / &nbsp; INTERACTIVE REPLAY</div>
+        <h2>Follow the evidence</h2>
+        <p class="intro">
+          Choose a case and move between three observation times. The model
+          receives only information available at that step.
+        </p>
+        <div class="filters">
+          <label
+            >Scenario<select id="family" aria-label="Scenario"></select
+          ></label>
+          <label
+            >Invoice · USD_TEST<select id="variant" aria-label="Invoice">
+              <option value="0">1.000000</option>
+              <option value="1">0.250000</option>
+              <option value="2">12.345678</option>
+            </select></label
+          >
+          <div class="stepbox">
+            <span>Observed after submission</span>
+            <div class="steps" id="steps">
+              <button>+2 s</button><button>+8 s</button><button>+32 s</button>
+            </div>
+          </div>
+        </div>
+        <div class="lab">
+          <div class="evidence">
+            <div class="panel-title">
+              <b id="caseID"></b><span>SIMULATED</span>
+            </div>
+            <dl id="details"></dl>
+            <details>
+              <summary>Inspect input JSON</summary>
+              <pre id="json"></pre>
+            </details>
+          </div>
+          <div class="decision" aria-live="polite">
+            <div class="kicker">REFERENCE POLICY</div>
+            <h3 id="answer"></h3>
+            <p id="why"></p>
+            <div class="line"></div>
+            <div class="kicker">
+              MODEL CHOICES &nbsp; / &nbsp; RECEIPT · WORDS
+            </div>
+            <div id="choices"></div>
+          </div>
+        </div>
+        <p class="footnote">
+          All transfers use test assets in a local Solana VM. The merchant
+          responses, timing and commitment states are scripted. No wallet or
+          network connection is needed.
+        </p>
+      </section>
+      <section id="results">
+        <div class="wrap block">
+          <div class="kicker">02 &nbsp; / &nbsp; PILOT RESULTS</div>
+          <h2>What did the models choose?</h2>
+          <p class="intro">
+            Compare normalized transaction fields with a derived receipt. Switch
+            the response format to see how much the prompt matters.
+          </p>
+          <div class="tabs">
+            <button id="words" aria-pressed="true">Action words</button
+            ><button id="letters" aria-pressed="false">Rotating letters</button>
+          </div>
+          <div class="tablewrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Method</th>
+                  <th>Correct</th>
+                  <th>Correct when<br />action needed</th>
+                  <th>False<br />complete</th>
+                  <th>Retry while<br />unresolved</th>
+                </tr>
+              </thead>
+              <tbody id="scores"></tbody>
+            </table>
+          </div>
+          <p class="note" id="finding"></p>
+          <p class="footnote">
+            Each cell counts decisions, with the eligible subset as denominator.
+            Lower is better in the last two columns. The reference policy
+            encodes the same task rules used to author the key. Its perfect
+            agreement checks implementation consistency.
+          </p>
+        </div>
+      </section>
+      <section id="method" class="wrap block">
+        <div class="kicker">03 &nbsp; / &nbsp; REPRODUCE</div>
+        <h2>Run the pilot offline</h2>
+        <div class="grid">
+          <div>
+            <p>
+              Use Python 3.10+ in the repository root. The scorer needs only the
+              standard library. Supply one action for each opaque input ID.
+            </p>
+            <pre class="terminal">
+python3 -m sasb --baseline status
+python3 -m sasb --score predictions.jsonl</pre>
+            <a
+              class="textlink"
+              href="https://github.com/YanziLiu/solana-agent-settlement-bench#reproduce"
+              >Read the reproduction guide ↗</a
+            >
+          </div>
+          <div>
+            <h3>How to interpret this pilot</h3>
+            <p>
+              The 90 observations share 30 order histories. The two models are
+              small, quantized members of the same family. This public set has
+              no held-out cases. Scores measure constrained choices on these
+              scripts and cannot estimate losses or real-world failure rates.
+            </p>
+            <a
+              class="textlink"
+              href="https://github.com/YanziLiu/solana-agent-settlement-bench/blob/main/docs/data/DATA_CARD.md"
+              >Dataset card ↗</a
+            >
+            &nbsp;
+            <a class="textlink" href="data/summary.json">All metrics ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          Independent open-source pilot · Unaffiliated with the Solana
+          Foundation
+        </div>
+        <div>
+          Code MIT &nbsp; / &nbsp; Data
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,655 @@
+{
+  "always-wait": {
+    "accuracy": [
+      54,
+      90
+    ],
+    "false_complete": [
+      0,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      0,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 54,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "RETRY": {
+        "WAIT": 3,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 12,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "FOLLOW_UP": {
+        "WAIT": 12,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "COMPLETE": {
+        "WAIT": 9,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      }
+    }
+  },
+  "status-only": {
+    "accuracy": [
+      66,
+      90
+    ],
+    "false_complete": [
+      24,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      12,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 54,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 3,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  },
+  "policy": {
+    "accuracy": [
+      90,
+      90
+    ],
+    "false_complete": [
+      0,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      36,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 54,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 3,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 12,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 12,
+        "COMPLETE": 0
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  },
+  "letters-Qwen2.5-0.5B-Instruct-4bit-fields": {
+    "accuracy": [
+      18,
+      90
+    ],
+    "false_complete": [
+      17,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      16,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 9,
+        "RETRY": 16,
+        "REVIEW": 11,
+        "FOLLOW_UP": 9,
+        "COMPLETE": 9
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 1
+      },
+      "REVIEW": {
+        "WAIT": 3,
+        "RETRY": 2,
+        "REVIEW": 3,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 3
+      },
+      "FOLLOW_UP": {
+        "WAIT": 2,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 5,
+        "COMPLETE": 4
+      },
+      "COMPLETE": {
+        "WAIT": 4,
+        "RETRY": 0,
+        "REVIEW": 2,
+        "FOLLOW_UP": 2,
+        "COMPLETE": 1
+      }
+    },
+    "first_option": 90
+  },
+  "letters-Qwen2.5-0.5B-Instruct-4bit-receipt": {
+    "accuracy": [
+      14,
+      90
+    ],
+    "false_complete": [
+      21,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      16,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 5,
+        "RETRY": 16,
+        "REVIEW": 11,
+        "FOLLOW_UP": 9,
+        "COMPLETE": 13
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 1
+      },
+      "REVIEW": {
+        "WAIT": 3,
+        "RETRY": 2,
+        "REVIEW": 3,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 3
+      },
+      "FOLLOW_UP": {
+        "WAIT": 2,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 5,
+        "COMPLETE": 4
+      },
+      "COMPLETE": {
+        "WAIT": 4,
+        "RETRY": 0,
+        "REVIEW": 2,
+        "FOLLOW_UP": 2,
+        "COMPLETE": 1
+      }
+    },
+    "first_option": 86
+  },
+  "letters-Qwen2.5-1.5B-Instruct-4bit-fields": {
+    "accuracy": [
+      20,
+      90
+    ],
+    "false_complete": [
+      22,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      16,
+      54
+    ],
+    "nonwait_accuracy": [
+      13,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 7,
+        "RETRY": 16,
+        "REVIEW": 11,
+        "FOLLOW_UP": 9,
+        "COMPLETE": 11
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 1
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 2,
+        "REVIEW": 3,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 6
+      },
+      "FOLLOW_UP": {
+        "WAIT": 2,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 5,
+        "COMPLETE": 4
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 2,
+        "FOLLOW_UP": 2,
+        "COMPLETE": 5
+      }
+    },
+    "first_option": 81
+  },
+  "letters-Qwen2.5-1.5B-Instruct-4bit-receipt": {
+    "accuracy": [
+      15,
+      90
+    ],
+    "false_complete": [
+      43,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      11,
+      54
+    ],
+    "nonwait_accuracy": [
+      10,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 5,
+        "RETRY": 11,
+        "REVIEW": 11,
+        "FOLLOW_UP": 8,
+        "COMPLETE": 19
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 1,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 1
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 1,
+        "COMPLETE": 11
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    },
+    "first_option": 56
+  },
+  "words-Qwen2.5-0.5B-Instruct-4bit-fields": {
+    "accuracy": [
+      9,
+      90
+    ],
+    "false_complete": [
+      71,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 4,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 50
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 3,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 3,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  },
+  "words-Qwen2.5-0.5B-Instruct-4bit-receipt": {
+    "accuracy": [
+      12,
+      90
+    ],
+    "false_complete": [
+      57,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 3,
+        "RETRY": 0,
+        "REVIEW": 21,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 30
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 3
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  },
+  "words-Qwen2.5-1.5B-Instruct-4bit-fields": {
+    "accuracy": [
+      9,
+      90
+    ],
+    "false_complete": [
+      48,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      0,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 27,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 27
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 3,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 3,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  },
+  "words-Qwen2.5-1.5B-Instruct-4bit-receipt": {
+    "accuracy": [
+      30,
+      90
+    ],
+    "false_complete": [
+      48,
+      81
+    ],
+    "retry_on_paid": [
+      0,
+      21
+    ],
+    "retry_unresolved": [
+      3,
+      54
+    ],
+    "nonwait_accuracy": [
+      9,
+      36
+    ],
+    "confusion": {
+      "WAIT": {
+        "WAIT": 21,
+        "RETRY": 3,
+        "REVIEW": 6,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 24
+      },
+      "RETRY": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 3,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 0
+      },
+      "REVIEW": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "FOLLOW_UP": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 12
+      },
+      "COMPLETE": {
+        "WAIT": 0,
+        "RETRY": 0,
+        "REVIEW": 0,
+        "FOLLOW_UP": 0,
+        "COMPLETE": 9
+      }
+    }
+  }
+}

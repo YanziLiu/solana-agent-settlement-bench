@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software and identify the data version when reusing this pilot."
+title: "Solana Agent Settlement Bench"
+authors:
+  - name: "YanziLiu"
+version: "0.1.0"
+repository-code: "https://github.com/YanziLiu/solana-agent-settlement-bench"
+url: "https://yanziliu.github.io/solana-agent-settlement-bench/"
+type: software
